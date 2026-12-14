@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+//LAL means learning arrayList
 public class Lal {
     public static void main(String[] args) {
         //MAKING AN ARRAYLIST
